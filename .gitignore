@@ -8,6 +8,7 @@
 
 # Build output
 bin/
+dist/
 
 # Secrets — service account JSON keys
 service-account.json
